@@ -17,6 +17,7 @@
 - Two from the following:
     - MATH 100+
     - BIOL173 PO; CHEM001B PO, CHEM051 PO, CHEM158A PO, CHEM158B PO; ECON052 PO, ECON101 PO, ECON102 PO, ECON107 PO, ECON154 PO, ECON167 PO; GEOL129 PO, GEOL185 PO; PHYS042 PO, PHYS070 PO, PHYS072 PO
-    - Any CS (expect CS50)
+    - Any Physics 100+
+    - Any CS (except CS50)
 
-- Two courses of MATH 100+
+- Two courses of MATH 120+
